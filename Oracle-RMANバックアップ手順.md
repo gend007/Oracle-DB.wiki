@@ -62,5 +62,11 @@ RMAN # backup dabase;
 ></pre>
  
 
-
-
+#### ④ターゲットデーターベースのオープン 
+```
+RMAN # alter database open;
+```
+ 
+><pre>
+> 文が処理されました
+></pre>
