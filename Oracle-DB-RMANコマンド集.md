@@ -12,3 +12,10 @@ RMAN # list backup;
 ```
 RMAN # list backup summary;
 ```
+<br><br><br>
+
+#### バックアップの削除
+```
+RMAN # delete backupset <バックアップセットKey>
+```
+
