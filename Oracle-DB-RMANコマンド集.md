@@ -54,3 +54,10 @@ RMAN # CONFIGURE ARCHIVELOG DELETION POLICY TO NONE;
 RMAN # BACKUP DATABASE PLUS ARCHIVELOG;
 ```
 <br><br>
+
+
+#### バックアップ・セットのクロスチェック
+```
+RMAN # CROSSCHECK BACKUP;
+```
+<br><br>
