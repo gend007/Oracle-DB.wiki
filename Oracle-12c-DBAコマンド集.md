@@ -11,3 +11,39 @@
 SELECT * FROM v$parameter;
 SELECT * FROM v$parameter2;
 ```
+<br><br>
+
+#### アーカイブログモードの確認
+```
+SELECT LOG_MODE FROM V$DATABASE;
+```
+<br><br>
+
+
+#### アーカイブログ出力先の確認
+```
+SELECT NAME, VALUE FROM V$PARAMETER WHERE NAME LIKE 'log_archive%';
+```
+<br><br>
+
+#### アーカイブログ出力先の確認
+```
+SELECT NAME, VALUE FROM V$PARAMETER WHERE NAME LIKE 'log_archive%';
+```
+<br><br>
+
+
+#### アーカイブログモードへ変更する
+ 
+※データベースがmount状態で実行する
+```
+ALTER DATABASE ARCHIVELOG;
+```
+<br><br>
+
+
+#### データベースのmount状態からopen状態にする
+```
+alter database open;
+```
+<br><br>
