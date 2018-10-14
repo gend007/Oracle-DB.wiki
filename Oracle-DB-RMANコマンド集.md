@@ -74,3 +74,9 @@ RMAN # CHANGE BACKUPSET <バックアップセットkey> UNAVAILABLE;
 RMAN # CHANGE BACKUPSET <バックアップセットkey> AVAILABLE;
 ```
 <br><br>
+
+#### 不要なバックアップを削除
+```
+RMAN # DELETE OBSOLETE;
+```
+<br><br>
