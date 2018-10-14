@@ -25,3 +25,23 @@ RMAN # delete backupset <バックアップセットKey>
 RMAN # CONFIGURE CONTROLFILE AUTOBACKUP ON;
 ```
 <br><br>
+
+
+#### バックアップの最適化
+```
+RMAN # CONFIGURE BACKUP OPTIMIZATION ON;
+```
+<br><br>
+
+
+#### バックアップの保存ポリシー設定
+```
+RMAN # CONFIGURE RETENTION POLICY TO RECOVERY WINDOW OF <保存日数> DAYS;
+```
+<br><br>
+
+#### 保存ポリシーに基づいて不要になったアーカイブ・ログ自動削除
+```
+RMAN # CONFIGURE ARCHIVELOG DELETION POLICY TO NONE;
+```
+<br><br>
