@@ -61,3 +61,16 @@ RMAN # BACKUP DATABASE PLUS ARCHIVELOG;
 RMAN # CROSSCHECK BACKUP;
 ```
 <br><br>
+
+#### バックアップのステータスを使用不可にする
+```
+RMAN # CHANGE BACKUPSET <バックアップセットkey> UNAVAILABLE;
+```
+<br><br>
+
+
+#### バックアップのステータスを使用可にする
+```
+RMAN # CHANGE BACKUPSET <バックアップセットkey> AVAILABLE;
+```
+<br><br>
