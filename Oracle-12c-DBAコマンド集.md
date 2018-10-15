@@ -47,3 +47,16 @@ ALTER DATABASE ARCHIVELOG;
 alter database open;
 ```
 <br><br>
+
+
+#### 高速リカバリ領域のサイズを指定
+```
+ALTER SYSTEM SET DB_RECOVERY_FILE_DEST_SIZE = <サイズ>;
+```
+<br><br>
+
+#### 高速リカバリ領域の場所を指定
+```
+LTER SYSTEM SET DB_RECOVERY_FILE_DEST = '<パス>';
+```
+<br><br>
