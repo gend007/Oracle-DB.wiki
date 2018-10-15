@@ -80,3 +80,24 @@ RMAN # CHANGE BACKUPSET <バックアップセットkey> AVAILABLE;
 RMAN # DELETE OBSOLETE;
 ```
 <br><br>
+
+
+#### データベースのレベル0の増分バックアップ作成
+```
+RMAN # BACKUP INCREMENTAL LEVEL 0 DATABASE;
+```
+<br><br>
+
+
+#### 差分増分バックアップにてレベル1を作成
+```
+RMAN # BACKUP INCREMENTAL LEVEL 1 DATABASE;
+```
+<br><br>
+
+
+#### 累積増分バックアップにてレベル1を作成
+```
+RMAN # BACKUP INCREMENTAL LEVEL 1 CUMULATIVE DATABASE;
+```
+<br><br>
