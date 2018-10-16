@@ -39,7 +39,7 @@ RMAN # startup mount
 #### ③バックアップ実行（バックアップセット） 
  
 ```
-RMAN # backup dabase;
+RMAN # backup dabase PLUS ARCHIVELOG;
 ```
  
 ><pre>
