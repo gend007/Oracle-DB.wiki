@@ -79,7 +79,7 @@ RMAN # RECOVER DATABASE;
  
 #### ⑤リセットログ付きでデータベースオープン
 ```
-RMAN # ALTER DATABASE OPEN RESETLOGS;
+RMAN # ALTER DATABASE OPEN;
 ``` 
 
 ><pre>
