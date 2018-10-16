@@ -16,20 +16,15 @@ oracle # rman target /
 
 #### ②データベースのレベル0の増分バックアップ作成
 ```
-RMAN # BACKUP INCREMENTAL LEVEL 0 DATABASE;
+RMAN # BACKUP INCREMENTAL LEVEL 0 DATABASE PLUS ARCHIVELOG;
 ```
 <br><br>
 
 
 #### ③差分増分バックアップにてレベル1を作成
 ```
-RMAN # BACKUP INCREMENTAL LEVEL 1 DATABASE;
+RMAN # BACKUP INCREMENTAL LEVEL 1 DATABASE PLUS ARCHIVELOG;
 ```
-<br><br>
 
-#### ④アーカイブREDOログ・ファイルをバックアップ
-```
-RMAN # BACKUP ARCHIVELOG ALL;
-```
 
 
