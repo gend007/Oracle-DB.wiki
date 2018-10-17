@@ -60,3 +60,17 @@ ALTER SYSTEM SET DB_RECOVERY_FILE_DEST_SIZE = <サイズ>;
 LTER SYSTEM SET DB_RECOVERY_FILE_DEST = '<パス>';
 ```
 <br><br>
+
+
+#### 通常のリストア・ポイントを作成
+```
+CREATE RESTORE POINT before_upgrade;
+```
+<br><br>
+
+
+#### 保証付きリストア・ポイントの作成
+```
+CREATE RESTORE POINT before_upgrade GUARANTEE FLASHBACK DATABASE;
+```
+<br><br>
