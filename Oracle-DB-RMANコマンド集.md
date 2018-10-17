@@ -108,3 +108,11 @@ RMAN # BACKUP INCREMENTAL LEVEL 1 CUMULATIVE DATABASE;
 RMAN # DELETE BACKUP;
 ```
 <br><br>
+
+
+
+#### リストア・ポイントの表示
+```
+RMAN # LIST RESTORE POINT ALL;
+```
+<br><br>
