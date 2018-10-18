@@ -85,6 +85,9 @@ RMAN # DELETE OBSOLETE;
 #### データベースのレベル0の増分バックアップ作成
 ```
 RMAN # BACKUP INCREMENTAL LEVEL 0 DATABASE;
+　
+（アーカイブログ、フォーマット指定、タグ指定版）
+RMAN # BACKUP INCREMENTAL LEVEL 0 DATABASE PLUS ARCHIVELOG format "<パス>" TAG <タグ名>
 ```
 <br><br>
 
@@ -92,6 +95,9 @@ RMAN # BACKUP INCREMENTAL LEVEL 0 DATABASE;
 #### 差分増分バックアップにてレベル1を作成
 ```
 RMAN # BACKUP INCREMENTAL LEVEL 1 DATABASE;
+ 
+（アーカイブログ、フォーマット指定、タグ指定版）
+RMAN # BACKUP INCREMENTAL LEVEL 1 DATABASE PLUS ARCHIVELOG format "<パス>" TAG <タグ名>
 ```
 <br><br>
 
@@ -99,6 +105,7 @@ RMAN # BACKUP INCREMENTAL LEVEL 1 DATABASE;
 #### 累積増分バックアップにてレベル1を作成
 ```
 RMAN # BACKUP INCREMENTAL LEVEL 1 CUMULATIVE DATABASE;
+
 ```
 <br><br>
 
