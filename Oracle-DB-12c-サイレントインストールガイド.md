@@ -93,7 +93,7 @@ oracle:# . ~/.bash_profile
 ⑦Oracle DB 12cをサイレントインストール<br>
 1.1. OUIのレスポンスファイル修正<br>
 ```
-oracle:# vi <インストールモジュールパス>/database/responsedb_install.rsp
+oracle:# vi <インストールモジュールパス>/database/db_install.rsp
 
 ※修正ポイント（例：）
 ・インストールタイプ
