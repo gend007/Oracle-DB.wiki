@@ -118,7 +118,8 @@ oracle.install.db.OSRACDBA_GROUP=dba
 ```
 1.2. OUIサイレント実行<br>
 ```
-oracle:# ./runInstaller -ignoreSysPrereqs -waitforcompletion -silent -responseFile /home/oracle/response/db_install.rsp
+oracle:# cd <インストールモジュール>
+./runInstaller -ignoreSysPrereqs -waitforcompletion -silent -responseFile /home/oracle/response/db_install.rsp
 ```
 以下のメッセージが表示されるが、問題なし
 >[WARNING] [INS-13014] ターゲット環境は、いくつかのオプションの要件を満たしていません。<br>
