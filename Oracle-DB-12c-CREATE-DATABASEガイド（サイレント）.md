@@ -46,7 +46,18 @@ oracle:# dbca -silent -createdatabase -templateName /home/oracle/templates/orcld
 ><pre>
 > SYSユーザー・パスワードを入力してください:
 　
-> SYSTEMユーザー・パスワードを入力してください:</pre>
+> SYSTEMユーザー・パスワードを入力してください:
+> Oracleインスタンスの作成および起動中
+> 1%完了
+> 4%完了
+> データベース・ファイルの作成中
+> 8%完了
+> データ・ディクショナリ・ビューの作成中
+> 10%完了
+（略）
+
+</pre>
+
 <br><br><br><br>
 ③sqlplusにてsysdba権限でローカル接続<br>
 ```
