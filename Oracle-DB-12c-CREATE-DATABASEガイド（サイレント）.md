@@ -45,7 +45,7 @@ oracle:# dbca -silent -createdatabase -templateName /home/oracle/templates/orcld
 ```
 ><pre>
 > SYSユーザー・パスワードを入力してください:
-　
+>　
 > SYSTEMユーザー・パスワードを入力してください:
 > Oracleインスタンスの作成および起動中
 > 1%完了
@@ -54,7 +54,7 @@ oracle:# dbca -silent -createdatabase -templateName /home/oracle/templates/orcld
 > 8%完了
 > データ・ディクショナリ・ビューの作成中
 > 10%完了
-（略）
+> （略）
 
 </pre>
 
