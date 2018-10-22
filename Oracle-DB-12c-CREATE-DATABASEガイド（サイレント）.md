@@ -10,10 +10,10 @@ netcaサイレント実行<br>
 ```
 oracle:# netca -silent -responsefile /home/oracle/response/netca.rsp
 ```
-※作成されるリスナー名：LISTENER、ポート：1521
+
 <br><br><br><br>
 ②CREATE DATABASE実行<br>
-1.1.レスポンスファイル修正<br>
+1.1.レスポンスファイル修正　※レスポンスファイルを指定してDBを作成する場合
 ```
 oracle:# vi dbca.rsp
 
@@ -43,6 +43,10 @@ oracle:# dbca -silent -createdatabase -responsefile /home/oracle/response/dbca.r
 （テンプレート指定の場合）
 oracle:# dbca -silent -createdatabase -templateName /home/oracle/templates/orcldb.dbt -gdbname genddb.com -sid orc
 ```
+><pre>
+> SYSユーザー・パスワードを入力してください:
+　
+> SYSTEMユーザー・パスワードを入力してください:</pre>
 <br><br><br><br>
 ③sqlplusにてsysdba権限でローカル接続<br>
 ```
