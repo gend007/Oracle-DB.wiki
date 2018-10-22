@@ -38,7 +38,10 @@ characterSet=JA16EUCTILDE
 
 1.2.DBCAにてサイレント実行<br>
 ```
+（レスポンスファイル指定の場合）
 oracle:# dbca -silent -createdatabase -responsefile /home/oracle/response/dbca.rsp
+（テンプレート指定の場合）
+oracle:# dbca -silent -createdatabase -templateName /home/oracle/templates/orcldb.dbt -gdbname genddb.com -sid orc
 ```
 <br><br><br><br>
 ③sqlplusにてsysdba権限でローカル接続<br>
