@@ -79,7 +79,7 @@ export ORACLE_BASE=/u01/app/oracle
 export ORACLE_HOME=${ORACLE_BASE}/product/12.2.0/db_1
 export LD_LIBRARY_PATH=$ORACLE_HOME/lib
 export ORACLE_SID=orcl
-export NLS_LANG=Japanese_japan.ja16euctilde
+export NLS_LANG=Japanese_Japan.UTF8
 export LC_ALL=ja_JP.utf8
 
 PATH=$PATH:$HOME/.local/bin:$HOME/bin:$ORACLE_HOME/bin
