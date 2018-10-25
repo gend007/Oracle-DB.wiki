@@ -51,7 +51,7 @@ ALTER SYSTEM SET DB_RECOVERY_FILE_DEST_SIZE = <サイズ>;
 
 #### 高速リカバリ領域の場所を指定
 ```
-LTER SYSTEM SET DB_RECOVERY_FILE_DEST = '<パス>';
+ALTER SYSTEM SET DB_RECOVERY_FILE_DEST = '<パス>';
 ```
 <br><br>
 
