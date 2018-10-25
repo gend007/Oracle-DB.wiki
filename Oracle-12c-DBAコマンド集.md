@@ -26,12 +26,6 @@ SELECT NAME, VALUE FROM V$PARAMETER WHERE NAME LIKE 'log_archive%';
 ```
 <br><br>
 
-#### アーカイブログ出力先の確認
-```
-SELECT NAME, VALUE FROM V$PARAMETER WHERE NAME LIKE 'log_archive%';
-```
-<br><br>
-
 
 #### アーカイブログモードへ変更する
  
