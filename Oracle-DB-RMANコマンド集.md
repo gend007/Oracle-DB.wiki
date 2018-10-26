@@ -5,7 +5,7 @@ RMANでよく使用するコマンドについての一覧
  
 # コマンド一覧
  
-#### バックアップ一覧の表示
+#### バックアップセット一覧の表示
 ```
 RMAN # list backup;
 ```
@@ -13,6 +13,19 @@ RMAN # list backup;
 RMAN # list backup summary;
 ```
 <br><br>
+
+
+
+#### イメージコピー一覧の表示
+```
+RMAN # list copy;
+```
+```
+RMAN # list copy summary;
+```
+<br><br>
+
+
 
 #### バックアップの削除
 ```
