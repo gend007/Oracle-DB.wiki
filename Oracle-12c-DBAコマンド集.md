@@ -68,3 +68,18 @@ CREATE RESTORE POINT before_upgrade;
 CREATE RESTORE POINT before_upgrade GUARANTEE FLASHBACK DATABASE;
 ```
 <br><br>
+
+
+
+
+#### Point-in-Timeリカバリ時に使用するアーカイブログ確認
+```
+SELECT RECID, STAMP, THREAD#, SEQUENCE#, FIRST_CHANGE#, 
+       FIRST_TIME, NEXT_CHANGE#
+FROM   V$ARCHIVED_LOG
+WHERE  RESETLOGS_CHANGE# =
+       ( SELECT RESETLOGS_CHANGE#
+         FROM   V$DATABASE_INCARNATION
+         WHERE  STATUS = 'CURRENT');
+```
+<br><br>
