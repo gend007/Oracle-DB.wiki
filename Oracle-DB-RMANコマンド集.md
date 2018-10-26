@@ -123,3 +123,11 @@ RMAN # DELETE BACKUP;
 RMAN # LIST RESTORE POINT ALL;
 ```
 <br><br>
+
+
+#### アーカイブREDOログの削除方針を有効
+```
+※ 以下はアーカイブログを２回ディスクにバックアップ後に削除する設定
+RMAN # CONFIGURE ARCHIVELOG DELETION POLICY TO BACKED UP 2 TIMES TO DISK;
+```
+<br><br>
