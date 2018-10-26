@@ -20,9 +20,6 @@ RMAN # list backup summary;
 ```
 RMAN # list copy;
 ```
-```
-RMAN # list copy summary;
-```
 <br><br>
 
 
