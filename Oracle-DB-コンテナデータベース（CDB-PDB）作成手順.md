@@ -17,16 +17,6 @@ createAsContainerDatabase=true
 <br><br>
 
 
- 
-#### ③DBCAにてCDB作成
-```
-
-``` 
-
-
-<br><br>
-
-
 #### ②DBCAにてサイレント実行
 ```
 oracle # dbca -silent -createdatabase -responsefile /home/oracle/response/dbca.rsp
@@ -43,6 +33,70 @@ oracle # dbca -silent -createdatabase -responsefile /home/oracle/response/dbca.r
 >データ・ディクショナリ・ビューの作成中
 >10%完了
 >（略）
+></pre>
+
+
+<br><br>
+
+
+
+#### ③sqlplusにてsysdba権限でCDBルートへ接続
+```
+oracle:# sqlplus / as sysdba
+```
+
+
+<br><br>
+
+
+
+#### ④PDBシードからPDBを作成
+```
+（usersのデフォルト表領域、FILE_NAME_CONVERT句オプションを使用した場合）
+SQL # CREATE PLUGGABLE DATABASE gendpdb ADMIN USER gendadm IDENTIFIED BY gendadm 
+DEFAULT TABLESPACE users DATAFILE '/home/oracle/DATA/gendpdb/users01.dbf' SIZE 250M AUTOEXTEND ON 
+FILE_NAME_CONVERT = ('/u01/app/oracle/oradata/genddb/pdbseed', '/home/oracle/DATA/gendpdb');
+```
+
+
+<br><br>
+
+
+#### ⑤PDBを読取り/書込みモードでオープン
+```
+SQL # ALTER PLUGGABLE DATABASE gendpdb OPEN READ WRITE;
+```
+
+
+<br><br>
+
+
+#### ⑤PDBを読取り/書込みモードでオープン
+```
+SQL # ALTER PLUGGABLE DATABASE gendpdb OPEN READ WRITE;
+```
+
+
+<br><br>
+
+
+#### ⑥作成したPDBへ切り替える
+```
+SQL # alter session set container=gendpdb;
+```
+
+
+<br><br>
+
+
+#### ⑦切り替え後の確認
+```
+SQL # show con_name
+```
+><pre>
+>CON_NAME
+>------------------------------
+>GENDPDB
 ></pre>
 
 
