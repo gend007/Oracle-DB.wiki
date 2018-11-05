@@ -17,6 +17,16 @@ createAsContainerDatabase=true
 <br><br>
 
 
+ 
+#### ③DBCAにてCDB作成
+```
+
+``` 
+
+
+<br><br>
+
+
 #### ②DBCAにてサイレント実行
 ```
 oracle # dbca -silent -createdatabase -responsefile /home/oracle/response/dbca.rsp
