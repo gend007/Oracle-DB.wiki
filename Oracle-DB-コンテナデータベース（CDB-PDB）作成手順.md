@@ -71,15 +71,6 @@ SQL # ALTER PLUGGABLE DATABASE gendpdb OPEN READ WRITE;
 <br><br>
 
 
-#### ⑤PDBを読取り/書込みモードでオープン
-```
-SQL # ALTER PLUGGABLE DATABASE gendpdb OPEN READ WRITE;
-```
-
-
-<br><br>
-
-
 #### ⑥作成したPDBへ切り替える
 ```
 SQL # alter session set container=gendpdb;
