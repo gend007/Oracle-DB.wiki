@@ -1,0 +1,37 @@
+# 概要 
+Oracle DBのCDB/PDBの手順を記載する 
+ 
+前提として、既にCDBが作成され、オープン状態であること
+<br><br><br>
+
+
+# 手順 
+ 
+#### ①SQLPLUSでコンテナのルートへ接続
+```
+oracle # sqlplus / as sysdba
+``` 
+
+
+<br><br>
+
+
+
+#### ①SQLPLUSでコンテナのルートへ接続
+```
+oracle # sqlplus / as sysdba
+``` 
+
+
+<br><br>
+
+
+
+#### ②アプリケーションコンテナの作成
+```
+SQL > CREATE PLUGGABLE DATABASE gendapp AS APPLICATION CONTAINER ADMIN USER gendadm IDENTIFIED BY gendadm 
+FILE_NAME_CONVERT = ('/u01/app/oracle/oradata/genddb/pdbseed', '/home/oracle/DATA/gendapp');
+``` 
+
+
+<br><br>
