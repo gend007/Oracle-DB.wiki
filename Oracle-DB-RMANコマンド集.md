@@ -151,3 +151,21 @@ RMAN # CONFIGURE ARCHIVELOG DELETION POLICY TO BACKED UP 2 TIMES TO DISK;
 RMAN # DELETE ARCHIVELOG ALL;
 ```
 <br><br>
+
+
+
+#### PDBのバックアップ
+```
+（CDBのルートの状態で実行）
+RMAN # BACKUP PLUGGABLE DATABASE gendpdb;
+```
+<br><br>
+
+
+
+#### CDBのバックアップ
+```
+（CDBのルートの状態で実行）
+RMAN # BACKUP DATABASE ROOT;
+```
+<br><br>
