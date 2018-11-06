@@ -17,15 +17,6 @@ oracle # sqlplus / as sysdba
 
 
 
-#### ①SQLPLUSでコンテナのルートへ接続
-```
-oracle # sqlplus / as sysdba
-``` 
-
-
-<br><br>
-
-
 
 #### ②アプリケーションコンテナの作成
 ```
