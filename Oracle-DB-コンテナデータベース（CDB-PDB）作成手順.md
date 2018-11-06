@@ -92,3 +92,18 @@ SQL # show con_name
 
 
 <br><br>
+
+
+### 補足
+#### EM Expressを構成する場合は下記を実施  
+※CDBのルートで実施する
+```
+（グローバルポートの構成）
+SQL # exec DBMS_XDB_CONFIG.SETGLOBALPORTENABLED(TRUE);
+
+（HTTPSポートを設定）
+SQL # exec DBMS_XDB_CONFIG.SETHTTPSPORT(5500);
+```
+
+
+<br><br>
