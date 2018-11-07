@@ -83,3 +83,20 @@ WHERE  RESETLOGS_CHANGE# =
          WHERE  STATUS = 'CURRENT');
 ```
 <br><br>
+
+
+#### CDB内の各コンテナに関する識別情報の表示
+```
+SQL > COLUMN NAME FORMAT A8
+SQL > SELECT NAME, CON_ID, DBID, CON_UID, GUID FROM V$CONTAINERS ORDER BY CON_ID;
+```
+<br><br>
+
+
+
+#### 各PDBのコンテナID、名前およびステータスの表示
+```
+SQL > COLUMN PDB_NAME FORMAT A15
+SQL > SELECT PDB_ID, PDB_NAME, STATUS FROM DBA_PDBS ORDER BY PDB_ID;
+```
+<br><br>
