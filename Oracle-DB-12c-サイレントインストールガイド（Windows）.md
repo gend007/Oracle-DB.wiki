@@ -32,5 +32,4 @@ oracle.install.OracleHomeUserPassword=kamemiya007
 C:\ cd  <インストールモジュールパス>
 C:\ setup -silent -noconfig -responseFile /home/oracle/response/db.rsp
 ```
-※EMのリスナー設定がされていない旨のメッセージが表示されるが問題なし  
-※SYSのパスワード入力を求められるので、入力すること
+
