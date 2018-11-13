@@ -52,11 +52,11 @@ dbOptions=JSERVER:false,ORACLE_TEXT:false,IMEDIA:false,CWMLITE:false,SPATIAL:fal
 C:\ dbca -silent -createDatabase -responseFile C:\Users\gend\Downloads\dbca.rsp
 ```
 ><pre>
->SYSユーザー・パスワードを入力してください:
+>SYSユーザー・パスワードを入力してください:  ←SYSのパスワード入力
 >
->SYSTEMユーザー・パスワードを入力してください:
+>SYSTEMユーザー・パスワードを入力してください:  ←SYSTEMのパスワード入力
 >
->Oracleホームのユーザー・パスワードを入力してください:
+>Oracleホームのユーザー・パスワードを入力してください:  ←インストール時指定したORACLEホームのパスワード入力
 >
 >Oracleインスタンスの作成および起動中
 >2%完了
