@@ -60,7 +60,8 @@ RMAN # ALTER DATABASE OPEN RESETLOGS;
 <br><br>
 
 ## ※⑤DBPITRの実行時にSCNを指定することもできる
-※ワンライナーで実行
+※ワンライナーで実行  
+※SCNはLIST BACKUPコマンドで確認できる
 ```
 RMAN # RUN
 {
