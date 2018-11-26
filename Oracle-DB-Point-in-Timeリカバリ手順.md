@@ -56,3 +56,15 @@ RMAN # RUN
 ```
 RMAN # ALTER DATABASE OPEN RESETLOGS;
 ```
+
+<br><br>
+
+## ※⑤DBPITRの実行時にSCNを指定することもできる
+※ワンライナーで実行
+RMAN # RUN
+{
+  SET UNTIL SCN 910374;
+  RESTORE DATABASE;
+  RECOVER DATABASE;
+}
+``` 
