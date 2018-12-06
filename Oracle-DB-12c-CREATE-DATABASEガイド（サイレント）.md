@@ -34,6 +34,9 @@ emConfiguration=DBEXPRESS
 datafileDestination=/DATA
 ・キャラクタセットの設定
 characterSet=JA16EUCTILDE
+
+・DBオプション（Oracle JVMなど）を導入したくない場合は下記のパラメータを記載
+-dbOptions=JSERVER:false,ORACLE_TEXT:false,IMEDIA:false,CWMLITE:false,SPATIAL:false,OMS:false,APEX:false,DV:false
 ```
 
 1.2.DBCAにてサイレント実行<br>
