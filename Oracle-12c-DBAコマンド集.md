@@ -125,3 +125,11 @@ col STATUS format a10
 SELECT GROUP#, MEMBERS, STATUS, ARCHIVED FROM V$LOG;
 ```
 <br><br>
+
+
+#### データベースインスタンスの状態確認
+```
+col INSTANCE_NAME format a7
+col STATUS format a7
+select INSTANCE_NAME,STATUS,STARTUP_TIME from V$instance;
+```
