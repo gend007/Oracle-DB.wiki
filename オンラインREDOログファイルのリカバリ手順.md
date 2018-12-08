@@ -16,7 +16,7 @@ SQL > startup mount
 <br><br>
 
 
-#### ②
+#### ②破損したオンラインREDOロググループの再初期化
 ```
 SQL > ALTER DATABASE CLEAR LOGFILE GROUP <対象のグループID>;
 ``` 
