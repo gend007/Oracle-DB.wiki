@@ -108,3 +108,20 @@ SQL > SELECT PDB_ID, PDB_NAME, STATUS FROM DBA_PDBS ORDER BY PDB_ID;
 ALTER SESSION SET CONTAINER = <PDB名>;
 ```
 <br><br>
+
+
+#### REDOログのファイル名確認
+```
+col STATUS format a7
+col MEMBER format a35
+SELECT GROUP#, STATUS, MEMBER FROM V$LOGFILE;
+```
+<br><br>
+
+
+#### REDOロググループがアクティブか確認
+```
+col STATUS format a10
+SELECT GROUP#, MEMBERS, STATUS, ARCHIVED FROM V$LOG;
+```
+<br><br>
