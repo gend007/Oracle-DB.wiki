@@ -70,3 +70,18 @@ RMAN # RUN
   RECOVER DATABASE;
 }
 ``` 
+
+
+<br><br>
+
+## ※⑤DBPITRの実行時にSEQUENCEを指定することもできる
+※ワンライナーで実行  
+※SEQUENCEはV$LOG動的パフォーマンスビューの「SEQUENCE#」で確認できる
+```
+RMAN # RUN
+{
+  SET UNTIL SEQUENCE 11;
+  RESTORE DATABASE;
+  RECOVER DATABASE;
+}
+``` 
