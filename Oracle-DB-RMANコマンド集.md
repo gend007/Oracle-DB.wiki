@@ -66,6 +66,15 @@ RMAN # BACKUP DATABASE PLUS ARCHIVELOG;
 <br><br>
 
 
+#### データベース全体バックアップを実行後、アーカイブログ削除
+ 
+※データベースがARCHIVELOGモードであること
+```
+RMAN # BACKUP DATABASE PLUS ARCHIVELOG DELETE ALL INPUT;
+```
+<br><br>
+
+
 #### バックアップ・セットのクロスチェック
 ```
 RMAN # CROSSCHECK BACKUP;
