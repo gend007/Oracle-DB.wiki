@@ -174,3 +174,37 @@ where d.tablespace_name = f.tablespace_name;
 <br><br>
 
 
+
+
+#### TEMP表領域状態確認
+```
+set lines 120
+set pages 100
+set term off
+tti off
+clear col
+col TABLESPACE_NAME     format a15
+col "TOTALSIZE(MB)"     format a20
+col "USED(MB)"          format a20
+col "FREE(MB)"          format a20
+col "USED(%)"           format 990.99
+SELECT
+  d.tablespace_name,
+  to_char(nvl(total_bytes/(1024*1024),0),'999,999') as "TOTALSIZE(MB)",
+  to_char(nvl((total_bytes - extnt_total_bytes)/(1024*1024),0),'999,999') as "USED(MB)",
+  to_char(nvl(extnt_total_bytes/(1024*1024),0),'999,999') as "FREE(MB)",
+  round(nvl((total_bytes - extnt_total_bytes)/total_bytes * 100,100),2) as "USED(%)"
+FROM
+  (SELECT tablespace_name, SUM(bytes) total_bytes FROM dba_temp_files GROUP BY tablespace_name) d,
+  (SELECT tablespace_name, SUM(bytes_used) extnt_total_bytes FROM v$temp_extent_pool GROUP BY tablespace_name) f
+WHERE d.tablespace_name = f.tablespace_name;
+
+```
+><pre>
+>TABLESPACE_NAME TOTALSIZE(MB)        USED(MB)             FREE(MB)             USED(%)
+>--------------- -------------------- -------------------- -------------------- -------
+>TEMP                  62                   60                    2               96.77
+</pre>
+
+
+<br><br>
