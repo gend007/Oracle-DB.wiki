@@ -208,3 +208,42 @@ WHERE d.tablespace_name = f.tablespace_name;
 
 
 <br><br>
+
+
+#### UNDO表領域状態確認（詳細）
+```
+set lines 120
+set pages 100
+set term off
+tti off
+clear col
+col TABLESPACE_NAME     format a15
+col "TOTALSIZE(MB)"     format a20
+col "USED(MB)"          format a20
+col "FREE(MB)"          format a20
+col "USED(%)"           format 990.99
+col "EXPIRED(MB)"       format a20
+SELECT 
+  d.tablespace_name,
+  to_char(nvl(total_bytes/(1024*1024),0),'999,999') as "TOTALSIZE(MB)",
+  to_char(nvl(act_unexp_total/(1024*1024),0),'999,999') as "USED(MB)",
+  to_char(nvl(exp_total/(1024*1024),0),'999,999') as "EXPIRED(MB)",
+  to_char(nvl(free_total/(1024*1024),0),'999,999') as "FREE(MB)",
+  round(nvl(act_unexp_total / (act_unexp_total+exp_total+free_total)*100,100),2) as "USED(%)" 
+FROM
+  (select tablespace_name, sum(bytes) act_unexp_total from dba_undo_extents where status in ('ACTIVE', 'UNEXPIRED') group by tablespace_name) a,
+  (select tablespace_name, sum(bytes) exp_total from dba_undo_extents where status = 'EXPIRED' group by tablespace_name) b,
+  (select tablespace_name, sum(bytes) free_total from dba_free_space group by tablespace_name) c,
+  (select tablespace_name from dba_tablespaces where CONTENTS = 'UNDO') d,
+  (select tablespace_name, sum(bytes) total_bytes from dba_data_files group by tablespace_name) e 
+WHERE a.tablespace_name = b.tablespace_name and c.tablespace_name = d.tablespace_name and d.tablespace_name = e.tablespace_name;
+
+```
+><pre>
+>TABLESPACE_NAME TOTALSIZE(MB)        USED(MB)             EXPIRED(MB)          FREE(MB)             USED(%)
+>--------------- -------------------- -------------------- -------------------- -------------------- -------
+>UNDOTBS1             200                   12                  170                   17                6.16
+</pre>
+
+
+<br><br>
