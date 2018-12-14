@@ -1,6 +1,6 @@
 # 概要 
  
-ここでは、Oracle 12c で、よく使用するコマンド一覧を記載する
+ここでは、DBAでよく使用するコマンド一覧を記載する
 <br><br><br>
 
 # コマンド一覧
@@ -133,3 +133,44 @@ col INSTANCE_NAME format a7
 col STATUS format a7
 select INSTANCE_NAME,STATUS,STARTUP_TIME from V$instance;
 ```
+
+<br><br>
+
+
+#### 表領域の使用状態確認
+```
+set lines 120
+set pages 100
+set term off
+tti off
+clear col
+col TABLESPACE_NAME     format a15
+col "TOTALSIZE(MB)"          format a20
+col "USED(MB)"          format a20
+col "FREE(MB)"          format a20
+col "USED(%)"           format 990.99
+select 
+  d.tablespace_name,
+  to_char(nvl(total_bytes/(1024*1024),0),'999,999') as "TOTALSIZE(MB)",
+  to_char(nvl((total_bytes - free_total_bytes)/(1024*1024),0),'999,999') as "USED(MB)",
+  to_char(nvl(free_total_bytes/(1024*1024),0),'999,999') as "FREE(MB)",
+  round(nvl((total_bytes - free_total_bytes)/total_bytes * 100,100),2) as "USED(%)"
+from 
+  (select tablespace_name,sum(bytes) total_bytes from dba_data_files group by tablespace_name) d,
+  (select tablespace_name,sum(bytes) free_total_bytes from dba_free_space group by tablespace_name) f
+where d.tablespace_name = f.tablespace_name;
+
+```
+><pre>
+>TABLESPACE_NAME TOTALSIZE(MB)        USED(MB)             FREE(MB)             USED(%)
+>--------------- -------------------- -------------------- -------------------- -------
+>SYSAUX               770                  731                   40               94.87
+>UNDOTBS1             800                   57                  743                7.16
+>USERS                  5                    3                    3               50.00
+>SYSTEM               890                  890                    0               99.96
+</pre>
+
+
+<br><br>
+
+
