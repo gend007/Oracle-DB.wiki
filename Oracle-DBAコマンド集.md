@@ -145,7 +145,7 @@ set term off
 tti off
 clear col
 col TABLESPACE_NAME     format a15
-col "TOTALSIZE(MB)"          format a20
+col "TOTALSIZE(MB)"     format a20
 col "USED(MB)"          format a20
 col "FREE(MB)"          format a20
 col "USED(%)"           format 990.99
@@ -245,5 +245,23 @@ WHERE a.tablespace_name = b.tablespace_name and c.tablespace_name = d.tablespace
 >UNDOTBS1             200                   12                  170                   17                6.16
 </pre>
 
+
+<br><br>
+
+
+#### PDB確認
+```
+col NAME       format a15
+col OPEN_MODE  format a10
+select CON_ID,NAME,OPEN_MODE,RESTRICTED from V$pdbs;
+```
+><pre>
+>    CON_ID NAME            OPEN_MODE  RESTRICTE
+>---------- --------------- ---------- ---------
+>         2 PDB$SEED        READ ONLY  NO
+>         3 GENDPDB         MOUNTED
+>         4 GENDAPP         MOUNTED
+>         5 GENDAPPPDB      MOUNTED
+</pre>
 
 <br><br>
