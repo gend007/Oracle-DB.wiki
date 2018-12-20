@@ -271,7 +271,7 @@ select CON_ID,NAME,OPEN_MODE,RESTRICTED from V$pdbs;
 #### フラッシュバックデータベースの使用確認
 ```
 col log_mode format a10
-col flashback_on format a10
+col flashback_on format a15
 select log_mode,flashback_on from v$database;
 ```
 
