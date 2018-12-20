@@ -62,9 +62,17 @@ RMAN > FLASHBACK DATABASE TO RESTORE POINT <リストアポイント名>;
 
 <br><br>
 
-
-#### ⑥リセットログ付きでデータベースをオープン
+#### ⑥データベースを読取り専用でオープンし、データベースの内容を検証
 ```
+RMAN > ALTER DATABASE OPEN READ ONLY;
+``` 
+
+<br><br>
+
+#### ⑦DBをシャットダウンおよびマウントし、リセットログ付きでデータベースをオープン
+```
+RMAN > shutdown immediate;
+RMAN > startup mount;
 RMAN > ALTER DATABASE OPEN RESETLOGS;
 ``` 
 
