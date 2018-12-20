@@ -265,3 +265,14 @@ select CON_ID,NAME,OPEN_MODE,RESTRICTED from V$pdbs;
 </pre>
 
 <br><br>
+
+
+
+#### フラッシュバックデータベースの使用確認
+```
+col log_mode format a5
+col flashback_on format a5
+select log_mode,flashback_on from v$database;
+```
+
+<br><br>
