@@ -80,3 +80,14 @@ END;
 <br><br>
 
 
+#### ④PDBの作成
+```
+CREATE PLUGGABLE DATABASE gendpdb_3 USING '/home/oracle/metadata/gendpdb_2.xml' 
+  NOCOPY 
+  TEMPFILE REUSE;
+```
+><pre>
+> プラガブル・データベースが作成されました。
+</pre>
+
+<br><br>
