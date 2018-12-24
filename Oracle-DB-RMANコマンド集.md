@@ -166,7 +166,7 @@ RMAN # DELETE ARCHIVELOG ALL;
 #### PDBのバックアップ
 ```
 （CDBのルートの状態で実行）
-RMAN # BACKUP PLUGGABLE DATABASE gendpdb;
+RMAN > BACKUP PLUGGABLE DATABASE gendpdb;
 ```
 <br><br>
 
@@ -175,6 +175,17 @@ RMAN # BACKUP PLUGGABLE DATABASE gendpdb;
 #### CDBのバックアップ
 ```
 （CDBのルートの状態で実行）
-RMAN # BACKUP DATABASE ROOT;
+RMAN > BACKUP DATABASE ROOT;
+```
+<br><br>
+
+
+#### PDBのリストア
+```
+（CDBのルートの状態で実行）
+RMAN > ALTER PLUGGABLE DATABASE gendpdb CLOSE;
+RMAN > RESTORE PLUGGABLE DATABASE gendpdb;
+RMAN > RECOVER PLUGGABLE DATABASE gendpdb;
+RMAN > ALTER PLUGGABLE DATABASE gendpdb OPEN;
 ```
 <br><br>
