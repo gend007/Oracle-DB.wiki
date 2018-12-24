@@ -23,3 +23,9 @@ TO dicdic_role;
 ```
 GRANT <ロール名> TO <ユーザID>;
 ```
+
+
+# CDBの共通ユーザ作成
+```
+CREATE USER C##<ユーザID> IDENTIFIED BY <パスワード>
+```
