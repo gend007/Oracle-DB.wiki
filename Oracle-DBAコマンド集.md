@@ -102,6 +102,13 @@ SQL > SELECT PDB_ID, PDB_NAME, STATUS FROM DBA_PDBS ORDER BY PDB_ID;
 <br><br>
 
 
+#### 各PDBのオープン状態確認
+```
+SQL > select CON_ID,NAME,open_mode,restricted from v$pdbs;
+```
+<br><br>
+
+
 
 #### ALTER SESSION文を使用したコンテナの切り替え
 ```
