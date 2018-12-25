@@ -104,6 +104,7 @@ SQL > SELECT PDB_ID, PDB_NAME, STATUS FROM DBA_PDBS ORDER BY PDB_ID;
 
 #### 各PDBのオープン状態確認
 ```
+col NAME format a15
 SQL > select CON_ID,NAME,open_mode,restricted from v$pdbs;
 ```
 <br><br>
