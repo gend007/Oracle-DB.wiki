@@ -292,3 +292,11 @@ select log_mode,flashback_on from v$database;
 alter PLUGGABLE DATABASE ALL open read write;
 ```
 <br><br>
+
+
+
+#### 全てのPDBのクローズ
+```
+alter PLUGGABLE DATABASE ALL close;
+```
+<br><br>
