@@ -284,3 +284,11 @@ select log_mode,flashback_on from v$database;
 ```
 
 <br><br>
+
+
+
+#### 全てのPDBの読み書きモードへ変更
+```
+alter PLUGGABLE DATABASE ALL open read write;
+```
+<br><br>
