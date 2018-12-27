@@ -80,3 +80,15 @@ RMAN > ALTER DATABASE OPEN RESETLOGS;
 
 
 <br><br>
+
+
+
+#### ⑧不要な場合、保証付きリストアポイントを削除
+```
+RMAN > DROP RESTORE POINT <保障付きリストアポイント名>
+``` 
+
+
+
+
+<br><br>
