@@ -300,3 +300,9 @@ alter PLUGGABLE DATABASE ALL open read write;
 alter PLUGGABLE DATABASE ALL close;
 ```
 <br><br>
+
+#### 制御ファイルのパス変更
+```
+alter system set control_files='/DATA01/orcl/control01.ctl', '/DATA01/orcl/control02.ctl' scope=spfile;
+```
+<br><br>
