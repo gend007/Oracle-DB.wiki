@@ -297,12 +297,61 @@ alter PLUGGABLE DATABASE ALL open read write;
 
 #### 全てのPDBのクローズ
 ```
-alter PLUGGABLE DATABASE ALL close;
+alter PLUGGABLE DATABASE ALL close immediate;
 ```
 <br><br>
 
 #### 制御ファイルのパス変更
 ```
 alter system set control_files='/DATA01/orcl/control01.ctl', '/DATA01/orcl/control02.ctl' scope=spfile;
+```
+<br><br>
+
+
+#### CDB共通ユーザの作成
+```
+※ルートコンテナ上で実施。PDB上で実行するとエラー
+create user c##testuser1 identified by testuser1;
+```
+<br><br>
+
+#### PDBローカルユーザの作成
+```
+※PDB上のみ実施。ルートコンテナで実行するとエラー
+create user testuser2 identified by testuser2;
+```
+<br><br>
+
+
+#### CDB共通ロールの作成
+```
+※ルートコンテナ上で実施。PDB上で実行するとエラー
+create role c##testrole1;
+```
+<br><br>
+
+#### PDBローカルロールの作成
+```
+※PDB上のみ実施。ルートコンテナで実行するとエラー
+create role testrole2;
+```
+<br><br>
+
+
+
+#### ローカルロールを共通ユーザへ付与
+```
+※containerのデフォルトはcurrent
+grant testrole2 to c##testuser1;
+
+※すべてのコンテナにロールを付与
+grant testrole2 to c##testuser1 container=all;
+```
+<br><br>
+
+
+#### 共通ロールを共通ユーザへ付与
+```
+grant c##testrole1 to c##testuser1 container=all;
 ```
 <br><br>
