@@ -355,3 +355,25 @@ grant testrole2 to c##testuser1 container=all;
 grant c##testrole1 to c##testuser1 container=all;
 ```
 <br><br>
+
+
+#### PDBで変更できるパラメータ確認
+```
+set lines 120
+set pages 100
+col name format a20
+col value format a35
+select CON_ID,name,value,ISPDB_MODIFIABLE from v$parameter;
+```
+<br><br>
+
+
+#### PDBごとの設定確認（メモリー上）
+```
+set lines 120
+set pages 100
+col name format a20
+col value format a35
+select CON_ID,name,value,ISPDB_MODIFIABLE from v$system_parameter;
+```
+<br><br>
