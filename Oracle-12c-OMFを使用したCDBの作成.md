@@ -115,3 +115,14 @@ startup nomount
 
 
 <br><br>
+
+
+
+#### ⑨CDB作成
+```
+CREATE DATABASE ORCL2 ENABLE PLUGGABLE DATABASE;
+```
+><per>
+>Database created.
+</per>
+
