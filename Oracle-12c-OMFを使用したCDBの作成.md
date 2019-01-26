@@ -30,7 +30,7 @@ cp -p orapworcl orapworcl2
 cp -p init.ora initorcl2.ora
 ``` 
 ><per>
->※初期化パラメータファイルには以下の内容を記載する
+>※初期化パラメータファイルには以下の内容を記載する  
 >db_name='ORCL2'
 </per>
 
