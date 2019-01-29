@@ -377,3 +377,19 @@ col value format a35
 select CON_ID,name,value,ISPDB_MODIFIABLE from v$system_parameter;
 ```
 <br><br>
+
+
+#### 【マルチテナント】初期化パラメータ変更
+※CDB/PDBで実行可、ISPDB_MODIFIABLがTRUEのパラメータは継承されない
+```
+alter system set <パラメータ> CONTAINER = CURRENT;
+```
+<br><br>
+
+
+#### 【マルチテナント】初期化パラメータ変更
+※CDBのみ実行可、ISPDB_MODIFIABLがTRUEのパラメータは継承される
+```
+alter system set <パラメータ> CONTAINER = ALL;
+```
+<br><br>
