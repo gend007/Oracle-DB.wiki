@@ -380,7 +380,8 @@ select CON_ID,name,value,ISPDB_MODIFIABLE from v$system_parameter;
 
 
 #### 【マルチテナント】初期化パラメータ変更
-※CDB/PDBで実行可、ISPDB_MODIFIABLがTRUEのパラメータは継承されない
+※CDB/PDBで実行可、ISPDB_MODIFIABLがTRUEのパラメータは継承されない  
+※CONTAINER句のデフォルトは”CURRENT”
 ```
 alter system set <パラメータ> CONTAINER = CURRENT;
 ```
@@ -388,7 +389,8 @@ alter system set <パラメータ> CONTAINER = CURRENT;
 
 
 #### 【マルチテナント】初期化パラメータ変更
-※CDBのみ実行可、ISPDB_MODIFIABLがTRUEのパラメータは継承される
+※CDBのみ実行可、ISPDB_MODIFIABLがTRUEのパラメータは継承される  
+※CONTAINER句のデフォルトは”CURRENT”
 ```
 alter system set <パラメータ> CONTAINER = ALL;
 ```
