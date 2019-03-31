@@ -81,7 +81,7 @@ ENABLE PLUGGABLE DATABASE
 @?/rdbms/admin/catcdb.sql
 ```
 ><pre>
-以下のプロンプトが表示されるので、パラメータ1にログ・ファイル・ディレクトリを、パラメータ2にログ・ファイル名を入力する。
+>以下のプロンプトが表示されるので、パラメータ1にログ・ファイル・ディレクトリを、パラメータ2にログ・ファイル名を入力する。
 >Enter value for 1: /tmp
 >Enter value for 2: create_cdb.log
 >  
