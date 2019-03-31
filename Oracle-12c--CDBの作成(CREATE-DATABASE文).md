@@ -85,7 +85,7 @@ ENABLE PLUGGABLE DATABASE
 >Enter value for 1: /tmp
 >Enter value for 2: create_cdb.log
 >  
-以下のプロンプトが表示されるので、管理者パスワードおよび一時表領域名を入力する。
+>以下のプロンプトが表示されるので、管理者パスワードおよび一時表領域名を入力する。
 >Enter new password for SYS: ********
 >Enter new password for SYSTEM: ********
 >Enter temporary tablespace name: TEMP
