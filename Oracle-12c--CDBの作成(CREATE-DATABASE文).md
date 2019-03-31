@@ -17,7 +17,13 @@ export ORACLE_SID=<SID>
 
 #### ②初期化パラメータファイル（PFILE）作成
 ```
-
+$ORACLE_HOME/dbs/init<SID>.ora
 ```
+><pre>
+>※推奨される最低限の初期化パラメータ  
+>DB_NAME=<SID>  
+>ENABLE_PLUGGABLE_DATABASE=true
+></pre>
+
 <br><br>
 
