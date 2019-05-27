@@ -7,7 +7,7 @@
 <br><br><br><br>
 ①Oracle DB 12cインストール前提のリポジトリインストール<br>
 ```
-root:# yum -y install binutils compat-libcap1 gcc gcc-c++ glibc glibc.i686 glibc-devel glibc-devel.i686 ksh libaio libaio.i686 libaio-devel libaio-devel.i686 libgcc libgcc.i686 libstdc++ libstdc++.i686 libstdc++-devel libstdc++-devel.i686 compat-libstdc++-33 compat-libstdc++-33.i686 libXi libXi.i686 libXtst libXtst.i686 make sysstat e2fsprogs e2fsprogs-libs libX11 libX11.i686 libXau libXau.i686 libxcb libxcb.i686 net-tools nfs-utils smartmontools
+root:# yum -y install binutils compat-libcap1 gcc gcc-c++ glibc glibc.i686 glibc-devel glibc-devel.i686 ksh libaio libaio.i686 libaio-devel libaio-devel.i686 libgcc libgcc.i686 libstdc++ libstdc++.i686 libstdc++-devel libstdc++-devel.i686 compat-libstdc++-33 compat-libstdc++-33.i686 libXi libXi.i686 libXtst libXtst.i686 make sysstat e2fsprogs e2fsprogs-libs libX11 libX11.i686 libXau libXau.i686 libxcb libxcb.i686 net-tools nfs-utils smartmontools unzip
 ```
 <br><br><br><br>
 ②カーネルパラメータ設定
